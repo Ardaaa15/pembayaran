@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rincian Kebutuhan Biaya - Pembayaran Semester 7</title>
+<style>
+  :root{
+    --paper:#f6f3ec;
+    --ink:#22201b;
+    --ink-soft:#5c5748;
+    --rule:#d8d2c2;
+    --accent:#7a6a4f;
+    --accent-deep:#463c2a;
+    --stamp:#a3401f;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:#e9e5d8;
+    font-family:'Georgia','Times New Roman',serif;
+    color:var(--ink);
+    display:flex;
+    justify-content:center;
+    padding:40px 16px;
+  }
+  .sheet{
+    width:100%;
+    max-width:680px;
+    background:var(--paper);
+    border:1px solid var(--rule);
+    box-shadow:0 2px 24px rgba(0,0,0,0.08);
+    padding:48px 40px 40px;
+    position:relative;
+  }
+  .eyebrow{
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    font-size:11px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--accent);
+    margin-bottom:6px;
+  }
+  h1{
+    font-size:28px;
+    margin:0 0 4px;
+    font-weight:400;
+    letter-spacing:.01em;
+    color:var(--accent-deep);
+  }
+  .sub{
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    font-size:13px;
+    color:var(--ink-soft);
+    margin-bottom:28px;
+  }
+  .meta{
+    display:flex;
+    justify-content:space-between;
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    font-size:12.5px;
+    color:var(--ink-soft);
+    border-top:1px solid var(--rule);
+    border-bottom:1px solid var(--rule);
+    padding:14px 0;
+    margin-bottom:28px;
+  }
+  .meta div span{display:block;color:var(--ink);font-size:14px;margin-top:2px;}
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    font-size:14px;
+  }
+  thead th{
+    text-align:left;
+    font-size:11px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color:var(--accent);
+    border-bottom:1px solid var(--ink);
+    padding:0 0 8px;
+  }
+  thead th.num{text-align:right;}
+  tbody td{
+    padding:12px 0;
+    border-bottom:1px solid var(--rule);
+    color:var(--ink);
+  }
+  tbody td.num{text-align:right;font-variant-numeric:tabular-nums;}
+  tfoot td{
+    padding-top:16px;
+    font-size:15px;
+    color:var(--accent-deep);
+  }
+  tfoot td.num{
+    text-align:right;
+    font-size:19px;
+    font-weight:bold;
+    font-variant-numeric:tabular-nums;
+  }
+  .note{
+    margin-top:28px;
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    font-size:12.5px;
+    line-height:1.6;
+    color:var(--ink-soft);
+    background:#efe9d8;
+    border-left:3px solid var(--accent);
+    padding:14px 16px;
+  }
+  .signoff{
+    margin-top:32px;
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    font-size:13px;
+    color:var(--ink-soft);
+  }
+  .signoff .name{
+    color:var(--ink);
+    font-weight:600;
+    margin-top:22px;
+  }
+  .stamp{
+    position:absolute;
+    top:44px;
+    right:40px;
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    font-size:10px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    color:var(--stamp);
+    border:1.5px solid var(--stamp);
+    padding:5px 10px;
+    transform:rotate(4deg);
+    opacity:.85;
+  }
+  @media(max-width:480px){
+    .sheet{padding:32px 20px;}
+    .meta{flex-direction:column;gap:12px;}
+    .stamp{top:20px;right:20px;}
+  }
+</style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="stamp">Belum Lunas</div>
+    <div class="eyebrow">Rincian Kebutuhan Biaya</div>
+    <h1>Semester 7</h1>
+    <div class="sub">Dokumen ini disusun sebagai informasi administrasi mahasiswa untuk keperluan pembayaran, pemilihan kelas, dan pengisian KRS.</div>
+
+    <div class="meta">
+      <div>Periode Pembayaran<span>16 Agustus 2026 - 31 Agustus 2026</span></div>
+      <div>Keperluan<span>Pemilihan Kelas & Pengisian KRS</span></div>
+    </div>
+
+    <table>
+      <thead>
+        <tr><th>Jenis Biaya</th><th class="num">Jumlah (Rp)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Herregistrasi Semester 7</td><td class="num">2.100.000</td></tr>
+        <tr><td>SPP Semester 7</td><td class="num">2.900.000</td></tr>
+        <tr><td>DPP Semester 7</td><td class="num">3.000.000</td></tr>
+        <tr><td>Praktikum</td><td class="num">1.000.000</td></tr>
+        <tr><td>Magang</td><td class="num">1.500.000</td></tr>
+        <tr><td>Kuliah Kerja Nyata (KKN)</td><td class="num">750.000</td></tr>
+        <tr><td>Seminar Proposal/Skripsi</td><td class="num">500.000</td></tr>
+      </tbody>
+      <tfoot>
+        <tr><td>Total Kebutuhan</td><td class="num">Rp 11.750.000</td></tr>
+      </tfoot>
+    </table>
+
+    <div class="note">
+     Rincian biaya pada dokumen ini merupakan estimasi kebutuhan administrasi perkuliahan Semester 7 yang digunakan sebagai acuan dalam persiapan pembayaran, termasuk kebutuhan pemilihan kelas dan pengisian KRS.
+
+Besaran biaya dapat mengalami penyesuaian sesuai dengan ketentuan dan nominal yang tercantum pada portal akademik. Oleh karena itu, mohon melakukan pengecekan kembali terhadap nominal pembayaran sebelum transaksi dilakukan.
+
+Pembayaran diharapkan dapat diselesaikan sesuai dengan rincian dan jadwal yang telah ditentukan.
+    </div>
+
+    <div class="signoff">
+      Demikian pemberitahuan ini disampaikan untuk dapat digunakan sebagaimana mestinya. Atas perhatian dan kerja samanya, disampaikan terima kasih.
+      <div class="name">Administrasi Semester 7</div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('today').textContent = new Date().toLocaleDateString('id-ID', { day:'numeric', month:'long', year:'numeric' });
+  </script>
+</body>
+</html>
